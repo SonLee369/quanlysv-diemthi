@@ -1,0 +1,5 @@
+{
+  "name": "Hệ thống Quản lý Sinh viên",
+  "description": "Một ứng dụng web React để quản lý thông tin sinh viên, môn học, điểm thi và thông báo, với các vai trò riêng biệt cho sinh viên và giáo viên.",
+  "requestFramePermissions": []
+}
